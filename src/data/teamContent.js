@@ -1,6 +1,6 @@
 export const cabinetMembers = [
   {
-    name: "Hardi Desai",
+    name: "Veeraditya Karan Parakh",
     role: "General Secretary Technical Affairs",
     email: "gsectech@iitb.ac.in",
     note: "Leads the student technical ecosystem and the broader direction of the council.",
@@ -32,7 +32,7 @@ export const clubLeadership = [
     description:
       "WnCC focuses on coding culture, mentorship, and beginner-friendly pathways into programming and development.",
     website: "https://itc.gymkhana.iitb.ac.in/wncc/",
-    managers: ["Ishit Garg", "Shreedhar Malpani"],
+    managers: ["Mithra" , "Avnish"],
   },
   {
     club: "BioX Club",
@@ -40,7 +40,7 @@ export const clubLeadership = [
     description:
       "BioX creates learning spaces around biotechnology and bioengineering through talks, workshops, and exploratory events.",
     website: "https://sites.google.com/view/biox-iitb/home",
-    managers: ["Shriya Bhadane", "Husayn Bootwala"],
+    managers: ["Ayush Mohapatra"],
   },
   {
     club: "Maths and Physics Club",
@@ -48,7 +48,7 @@ export const clubLeadership = [
     description:
       "MnP builds a community for scientific curiosity through quizzes, talks, discussions, and research-driven exploration.",
     website: "https://mnp-club.github.io/about/",
-    managers: ["Soham Sahasrabuddhe", "Nirav Bhattad"],
+    managers: ["Sanaa" , " Visharad"],
   },
   {
     club: "Krittika",
@@ -56,7 +56,7 @@ export const clubLeadership = [
     description:
       "Krittika fosters amateur astronomy at IIT Bombay through stargazing sessions, talks, trips, and projects.",
     website: "https://krittikaiitb.github.io/",
-    managers: ["Anvit Khade", "Yash Palwe"],
+    managers: ["Vihang Vidwans" , "Guru jahnavi"],
   },
   {
     club: "Aeromodelling Club",
@@ -64,7 +64,7 @@ export const clubLeadership = [
     description:
       "Aeromodelling Club brings together students interested in flight, drones, aircraft design, and hands-on aerospace exploration.",
     website: "https://itc.gymkhana.iitb.ac.in/aero/",
-    managers: ["Krupa Pai", "Visvakrt Ram"],
+    managers: ["manager"],
   },
   {
     club: "Chemistry Club and ChemE TL",
@@ -72,7 +72,7 @@ export const clubLeadership = [
     description:
       "This club-community connects chemistry and chemical engineering enthusiasts through events, discussions, and practical exploration.",
     website: "https://chemclubiitb.wordpress.com/",
-    managers: ["Aniket Kumar Agarwal", "Jay Shah"],
+    managers: ["Omanshu" , "Sweta"],
   },
   {
     club: "Electronics and Robotics Club",
@@ -80,7 +80,7 @@ export const clubLeadership = [
     description:
       "ERC builds a space for electronics, robotics, embedded systems, and hands-on technical tinkering across the institute.",
     website: "https://erc.tech-iitb.org/",
-    managers: ["Srivathsa Thotakura", "Saravan Kumar Boddeda"],
+    managers: ["Aditya Patel" , "Daksh Makwana"],
   },
   {
     club: "Energy and Sustainability Club",
@@ -88,7 +88,7 @@ export const clubLeadership = [
     description:
       "Energy Club explores renewable energy, sustainability, climate-focused technology, and policy through events and projects.",
     website: "https://energy.tech-iitb.org/",
-    managers: ["Shourya Goyal", "Vachan Vinod"],
+    managers: ["Sushant Kashyap"],
   },
   {
     club: "Tinkerers' Laboratory",
@@ -96,7 +96,7 @@ export const clubLeadership = [
     description:
       "TL is IIT Bombay's student-run makerspace for prototyping, building, and turning experimental ideas into working projects.",
     website: "https://itc.gymkhana.iitb.ac.in/TL/index.html",
-    managers: ["Dhruv Chaturvedi", "Prathamesh Bende"],
+    managers: ["Sairam"],
   },
  
   {
@@ -105,7 +105,7 @@ export const clubLeadership = [
     description:
       "The Cyber Security Community creates space for hands-on learning around security concepts, capture-the-flag culture, systems thinking, and responsible hacking.",
     website: "https://www.tech-iitb.org/otherbodies/",
-    managers: ["Niral Charan (Chiral Naran)"],
+    managers: ["Keshav Kumar"],
   },
  
   {
@@ -114,6 +114,6 @@ export const clubLeadership = [
     description:
       "Quant Community explores markets, data-driven decision making, mathematical modeling, and quantitative finance through peer learning and technical sessions.",
     website: "https://www.tech-iitb.org/otherbodies/",
-    managers: ["Siva Madhav Chinta", "Prabhat Dubey"],
+    managers: ["Hrishika" , "Mudil"],
   },
 ];
