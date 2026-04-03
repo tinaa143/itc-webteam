@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --theme-primary: #f4f7ff;
+  --theme-action: #67e8f9;
+  --theme-background: #060816;
+  --theme-support: #b8c3ff;
+  --theme-bg-top: #050816;
+  --theme-bg-mid: #0a1333;
+  --theme-bg-bottom: #1a1242;
+  --theme-surface: rgba(10, 14, 38, 0.8);
+  --theme-surface-strong: rgba(11, 18, 48, 0.94);
+  --theme-surface-soft: rgba(16, 28, 67, 0.78);
+  --theme-surface-deep: rgba(12, 20, 52, 0.9);
+  --theme-surface-elevated: rgba(124, 58, 237, 0.28);
+  --theme-border: rgba(142, 163, 255, 0.26);
+  --theme-border-strong: rgba(103, 232, 249, 0.6);
+  --theme-border-soft: rgba(232, 239, 255, 0.14);
+  --theme-accent: var(--theme-action);
+  --theme-accent-strong: #a855f7;
+  --theme-text: #f9fbff;
+  --theme-muted: rgba(232, 238, 255, 0.86);
+  --theme-body-text: #edf2ff;
+  --theme-body-muted: #bbc6ff;
+  --theme-shadow: rgba(2, 6, 23, 0.46);
+  --theme-shadow-strong: rgba(2, 6, 23, 0.7);
+  --theme-glow: rgba(103, 232, 249, 0.22);
+  --theme-glow-strong: rgba(168, 85, 247, 0.26);
+  --theme-focus: rgba(103, 232, 249, 0.18);
+  --theme-button-text: #050816;
+}
+
+body {
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  color: var(--theme-body-text);
+  background:
+    radial-gradient(circle at 18% 18%, var(--theme-glow), transparent 18%),
+    radial-gradient(circle at 82% 18%, var(--theme-glow-strong), transparent 22%),
+    radial-gradient(circle at 52% 72%, rgba(96, 165, 250, 0.14), transparent 28%),
+    linear-gradient(155deg, var(--theme-bg-top), var(--theme-bg-mid) 56%, var(--theme-bg-bottom));
+  background-attachment: fixed;
+  line-height: 1.6;
+  padding-top: 120px;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(120deg, rgba(103, 232, 249, 0.05), transparent 30%),
+    linear-gradient(300deg, rgba(168, 85, 247, 0.08), transparent 34%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: rgba(103, 232, 249, 0.28);
+  color: var(--theme-text);
+}
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
